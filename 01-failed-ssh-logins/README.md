@@ -102,7 +102,7 @@ Dec 26 10:15:35 web01 sshd[2143]: Failed password for root from 203.0.113.25 por
 
 | Role | What they look for | Why |
 |---|---|---|
-| IT Support | Failed password for one user | User says they can not log in. Log shows wrong password or wrong username. |
+| IT Support / System Admin | Failed password for one user | User says they can not log in. Log shows wrong password or wrong username. |
 | DevOps | Failed logins for a service or deploy user | A script or pipeline is failing because its key or password changed. |
 | Security | Many fails from one IP, invalid users, root attempts | Signs of a brute force attack. |
 
@@ -124,7 +124,7 @@ Both settings above go in `/etc/ssh/sshd_config`. Test with a second session ope
 
 ## Quick cheat sheet
 
-| I want to... | Command |
+| Use | Command |
 |---|---|
 | See last lines of SSH log | `sudo tail -n 20 /var/log/auth.log` |
 | See failed passwords | `sudo grep "Failed password" /var/log/auth.log` |
