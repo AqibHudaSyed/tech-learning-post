@@ -19,3 +19,4 @@ Simple notes on Linux, networking, cloud and security. Each folder has the full 
 | Log Analysis with AWK, Grep and Sed | Linux | [PDF](older-posts/log-analysis-with-awk-grep-sed.pdf) |
 | Network Protocols | Networking | [PDF](older-posts/network-protocols.pdf) |
 | Top 45 PostgreSQL Interview Questions | Databases | [PDF](older-posts/top-45-postgresql-interview-questions.pdf) |
+| Linux and Networking Interview QnA | Linux, Networking | [PDF](older-posts/linux-and-networking-interview-qna.pdf) |
