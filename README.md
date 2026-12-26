@@ -13,3 +13,8 @@ Simple notes on Linux, networking, cloud and security. Each folder has the full 
 | Shell Scripting for DevOps | Linux, Automation | [PDF](older-posts/shell-scripting-for-devops.pdf) |
 | Git and GitHub Handbook | Git | [PDF](older-posts/git-and-github-handbook.pdf) |
 | Scenario-based Linux Interview Questions | Linux | [PDF](older-posts/scenario-based-linux-interview-questions.pdf) |
+| Linux Troubleshooting Scenarios | Linux | [PDF](older-posts/linux-troubleshooting-scenarios.pdf) |
+| Linux Interview Q&A for 3+ Years | Linux | [PDF](older-posts/linux-interview-qna-for-3-plus-years.pdf) |
+| Linux Volume Management and AWS EBS | Linux, AWS | [PDF](older-posts/linux-volume-management-aws-ebs.pdf) |
+| Log Analysis with AWK, Grep and Sed | Linux | [PDF](older-posts/log-analysis-with-awk-grep-sed.pdf) |
+| Network Protocols | Networking | [PDF](older-posts/network-protocols.pdf) |
