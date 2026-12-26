@@ -18,3 +18,4 @@ Simple notes on Linux, networking, cloud and security. Each folder has the full 
 | Linux Volume Management and AWS EBS | Linux, AWS | [PDF](older-posts/linux-volume-management-aws-ebs.pdf) |
 | Log Analysis with AWK, Grep and Sed | Linux | [PDF](older-posts/log-analysis-with-awk-grep-sed.pdf) |
 | Network Protocols | Networking | [PDF](older-posts/network-protocols.pdf) |
+| Top 45 PostgreSQL Interview Questions | Databases | [PDF](older-posts/top-45-postgresql-interview-questions.pdf) |
